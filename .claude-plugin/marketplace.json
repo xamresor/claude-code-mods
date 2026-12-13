@@ -1,0 +1,8 @@
+{
+  "name": "roman-mods",
+  "owner": { "name": "Romans Sereda" },
+  "plugins": [
+    { "name": "session-gauge", "source": "./session-gauge", "description": "Полоса над полем ввода: контекст, 5-часовой и недельный лимит, таймер кэша" },
+    { "name": "tool-colors", "source": "./tool-colors", "description": "Цвет и значок у строк вызовов инструментов" }
+  ]
+}
